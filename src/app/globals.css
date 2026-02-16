@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #121212;
+  --brand-charcoal: #121212;
+  --brand-goldenrod: #DAA520;
+  --brand-amber: #FFBF00;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #121212;
+    --foreground: #ffffff;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-brand-goldenrod text-brand-charcoal px-6 py-3 rounded-md font-semibold hover:bg-brand-amber transition-colors;
+  }
+  .btn-outline {
+    @apply border-2 border-brand-goldenrod text-brand-goldenrod px-6 py-3 rounded-md font-semibold hover:bg-brand-goldenrod hover:text-brand-charcoal transition-all;
+  }
+}
