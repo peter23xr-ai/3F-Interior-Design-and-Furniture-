@@ -1,0 +1,12 @@
+[
+  {
+    "id": "crawled-1",
+    "name": "Modern Minimalist Sofa",
+    "category": "sofas",
+    "price": 450000,
+    "images": ["https://images.unsplash.com/photo-1550254478-ead40ca8a47e?auto=format&fit=crop&q=80&w=800"],
+    "description": "A sleek, modern minimalist sofa discovered by XestCraft AI.",
+    "features": ["Minimalist design", "High-density foam", "Durable fabric"],
+    "specs": { "Dimensions": "220cm x 90cm", "Material": "Fabric" }
+  }
+]
